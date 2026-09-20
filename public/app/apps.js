@@ -17,7 +17,7 @@ var APPS = [
     version: "1.2.8",
     size: "34.6 MB",
     date: "2026-08-24",
-    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/qingshishan-app.apk"
+    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/hxz-app.apk"
   },
   {
     id: "baima",
@@ -27,7 +27,7 @@ var APPS = [
     version: "1.1.5",
     size: "38.3 MB",
     date: "2026-03-31",
-    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/baima-app.apk"
+    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/ltqc-app.apk"
   },
   {
     id: "mingshan",
@@ -37,7 +37,7 @@ var APPS = [
     version: "2.1.1",
     size: "49.4 MB",
     date: "2026-06-23",
-    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/mingshan-app.apk"
+    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/ms-app.apk"
   },
   {
     id: "let",
