@@ -1,5 +1,16 @@
 var APPS = [
   {
+    id: "qg",
+    name: "西南丘港",
+    desc: "西南丘港流域项目移动端",
+    accent: ["#0e7490", "#22d3ee"],
+    version: "1.0.1",
+    size: "47.1 MB",
+    date: "2026-12-01",
+    note: "安装包上传中",
+    apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/qg-app.apk"
+  },
+  {
     id: "zjj",
     name: "张家咀水库",
     desc: "水库信息化管理移动端",
