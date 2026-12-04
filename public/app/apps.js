@@ -2,7 +2,7 @@
  * @Author: ssyzi 752131932@qq.com
  * @Date: 2026-09-09 16:07:21
  * @LastEditors: ssyzi 752131932@qq.com
- * @LastEditTime: 2026-12-04 14:00:22
+ * @LastEditTime: 2026-12-04 14:30:15
  * @FilePath: \app\apps.js
  * @Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
  */
@@ -15,7 +15,7 @@ var APPS = [
     version: "1.0.1",
     size: "47.1 MB",
     date: "2026-12-01",
-    note: "安装包上传中",
+    // note: "安装包上传中",
     apkUrl: "https://pub-915f8f2224824314af379ef3757613ae.r2.dev/apk-down/qg-app.apk"
   },
   {
